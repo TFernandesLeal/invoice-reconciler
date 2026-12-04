@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: Xero NZ
+Invoice Number: INV-2026-316
+PO Reference: PO-216
+Date: 2026-12-03
+Description: Accounting Platform Subscription
+Net Amount: 753.78
+GST (15%): 113.07
+Total NZD: 866.85

@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: Datacom NZ
+Invoice Number: INV-2026-331
+PO Reference: PO-231
+Date: 2026-12-03
+Description: Azure Cloud Hosting & Support
+Net Amount: 468.48
+GST (15%): 70.27
+Total NZD: 538.75

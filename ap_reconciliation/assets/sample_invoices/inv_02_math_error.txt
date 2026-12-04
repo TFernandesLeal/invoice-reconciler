@@ -1,0 +1,9 @@
+﻿TAX INVOICE
+Vendor: Mainfreight
+Invoice Number: INV-2026-884
+PO Reference: PO-102
+Date: 2026-12-02
+Description: Auckland Metro Pallet Freight
+Net Amount: 200.00
+GST (15%): 30.00
+Total NZD: 250.00

@@ -1,0 +1,8 @@
+﻿COMMERCIAL INVOICE
+Vendor: Amazon Web Services (AWS)
+Invoice Number: INV-AWS-901
+PO Reference: PO-301
+Currency: USD
+Net Amount: 200.00
+Tax / GST: 0.00
+Total USD: 200.00

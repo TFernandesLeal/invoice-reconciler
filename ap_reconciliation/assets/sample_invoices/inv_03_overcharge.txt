@@ -1,0 +1,9 @@
+﻿TAX INVOICE
+Vendor: OfficeMax
+Invoice Number: INV-2026-519
+PO Reference: PO-103
+Date: 2026-12-03
+Description: Ergonomic Monitors & Desk Stands
+Net Amount: 500.00
+GST (15%): 75.00
+Total NZD: 575.00

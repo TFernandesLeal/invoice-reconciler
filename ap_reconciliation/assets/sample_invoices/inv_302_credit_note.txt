@@ -1,0 +1,8 @@
+﻿CREDIT NOTE
+Vendor: Spark NZ
+Invoice Number: CR-2026-011
+PO Reference: PO-101
+Currency: NZD
+Net Amount: -50.00
+GST (15%): -7.50
+Total Credit NZD: -57.50

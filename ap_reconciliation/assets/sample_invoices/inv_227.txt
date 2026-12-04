@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: OfficeMax
+Invoice Number: INV-2026-327
+PO Reference: PO-227
+Date: 2026-12-03
+Description: Ergonomic Chairs & Stationery
+Net Amount: 1818.57
+GST (15%): 272.79
+Total NZD: 2091.36

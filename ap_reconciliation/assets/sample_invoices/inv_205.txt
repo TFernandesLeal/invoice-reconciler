@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: Genesis Energy
+Invoice Number: INV-2026-305
+PO Reference: PO-205
+Date: 2026-12-03
+Description: Auckland Office Electricity
+Net Amount: 180.50
+GST (15%): 27.07
+Total NZD: 207.57

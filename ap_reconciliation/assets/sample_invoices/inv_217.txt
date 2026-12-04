@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: Air New Zealand
+Invoice Number: INV-2026-317
+PO Reference: PO-217
+Date: 2026-12-03
+Description: AKL-WLG Corporate Flights
+Net Amount: 490.85
+GST (15%): 73.63
+Total NZD: 564.48

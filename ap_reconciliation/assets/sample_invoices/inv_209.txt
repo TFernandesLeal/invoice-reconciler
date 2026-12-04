@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: Mainfreight
+Invoice Number: INV-2026-309
+PO Reference: PO-209
+Date: 2026-12-03
+Description: North Island Linehaul Freight
+Net Amount: 687.62
+GST (15%): 103.14
+Total NZD: 790.76

@@ -1,0 +1,8 @@
+﻿INVOICE
+Vendor: Global SaaS Corp
+Invoice Number: INV-USD-902
+PO Reference: PO-301
+Currency: USD
+Net Amount: 100.00
+GST (15%): 15.00
+Total USD: 115.00

@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: Noel Leeming Commercial
+Invoice Number: INV-2026-347
+PO Reference: PO-9947
+Date: 2026-12-03
+Description: Meeting Room AV Hardware
+Net Amount: 1980.53
+GST (15%): 297.08
+Total NZD: 2277.61

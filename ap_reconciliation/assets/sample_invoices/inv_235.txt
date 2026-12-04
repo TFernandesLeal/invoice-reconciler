@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: Fletcher Building Supplies
+Invoice Number: INV-2026-335
+PO Reference: PO-235
+Date: 2026-12-03
+Description: Warehouse Maintenance Materials
+Net Amount: 381.18
+GST (15%): 57.18
+Total NZD: 505.92

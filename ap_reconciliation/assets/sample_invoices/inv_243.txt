@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: Spark NZ
+Invoice Number: INV-2026-343
+PO Reference: PO-243
+Date: 2026-12-03
+Description: Fibre & Mobile Fleet Plan
+Net Amount: 1485.59
+GST (15%): 222.84
+Total NZD: 1708.43

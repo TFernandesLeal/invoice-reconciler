@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: PB Tech
+Invoice Number: INV-2026-345
+PO Reference: PO-245
+Date: 2026-12-03
+Description: Laptops & USB-C Docks
+Net Amount: 665.95
+GST (15%): 99.89
+Total NZD: 765.84

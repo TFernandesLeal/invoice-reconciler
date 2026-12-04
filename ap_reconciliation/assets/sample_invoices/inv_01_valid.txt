@@ -1,0 +1,9 @@
+﻿TAX INVOICE
+Vendor: Spark NZ
+Invoice Number: INV-2026-001
+PO Reference: PO-101
+Date: 2026-12-01
+Description: Business Fibre Broadband Monthly Plan
+Net Amount: 100.00
+GST (15%): 15.00
+Total NZD: 115.00

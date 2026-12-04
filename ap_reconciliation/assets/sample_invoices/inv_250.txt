@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: NZ Post Business
+Invoice Number: INV-2026-350
+PO Reference: PO-250
+Date: 2026-12-03
+Description: Overnight Courier Satchels
+Net Amount: 2109.15
+GST (15%): 316.37
+Total NZD: 2425.52

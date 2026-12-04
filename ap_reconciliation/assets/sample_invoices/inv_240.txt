@@ -1,0 +1,9 @@
+TAX INVOICE
+Vendor: Watercare Commercial
+Invoice Number: INV-2026-340
+PO Reference: PO-240
+Date: 2026-12-03
+Description: Commercial Water & Wastewater
+Net Amount: 800.45
+GST (15%): 120.07
+Total NZD: 920.52
